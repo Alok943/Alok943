@@ -1,112 +1,167 @@
-# Hi, I'm Alok Singh 👋
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00d4ff&height=220&section=header&text=Alok%20Singh&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20Building%20intelligent%20systems&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Alok Singh" />
+</p>
 
-**B.Tech AI & ML · Amity University Gurugram · Final Year**
+<p align="center">
+  <a href="https://github.com/Alok943">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=640&lines=%3E+Multi-agent+LLM+pipelines;%3E+On-device+computer+vision;%3E+Spaced-repetition+%2B+AI+examiners;%3E+RAG+%26+recommendation+systems;%3E+Production-grade+AI+backends" alt="Typing SVG" />
+  </a>
+</p>
 
-I build applied AI systems that run in the real world: multi-agent LLM pipelines, on-device computer vision, retrieval and recommendation, and the production backends behind them.
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-AI%20%26%20ML-302b63?style=for-the-badge&labelColor=0f0c29" />
+  <img src="https://img.shields.io/badge/Amity%20University-Final%20Year-00d4ff?style=for-the-badge&labelColor=0f0c29" />
+  <img src="https://img.shields.io/badge/Open%20to-Internships%20%2B%20Full--time-39ff14?style=for-the-badge&labelColor=0f0c29" />
+</p>
 
-🔍 **Open to AI/ML internships and full-time roles.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/alok-singh-61102222a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://huggingface.co/Alok8732"><img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
+  <a href="mailto:aloksingh98541@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
----
+```python
+class AlokSingh:
+    role      = "AI / ML Engineer"
+    education = "B.Tech AI & ML @ Amity University Gurugram (final year)"
+    builds    = ["LLM agents", "on-device vision", "RAG", "recommenders", "AI backends"]
+    principle = "Ship things that work in the real world, not just in notebooks."
+    status    = "Open to AI/ML internships and full-time roles"
+```
 
-## Featured projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:00d4ff&height=2" width="100%" />
+
+## ⚡ Featured Builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🧠 [RetainHQ](https://retainhq.app)
-> Track what you remember, not what you complete
+**Track what you remember, not what you complete.**
 
-A learning-retention platform for engineers. Log what you study once (or let the browser extension capture it from LeetCode, YouTube, Coursera and more), and RetainHQ schedules reviews with the FSRS-4.5 spaced-repetition algorithm while an LLM examiner generates questions and grades your free recall.
+Learning-retention platform: an FSRS-4.5 scheduler + an LLM examiner that writes questions and grades your free recall. A browser companion auto-captures study from LeetCode, YouTube and Coursera.
 
-- FSRS-4.5 scheduler targeting 90% retention, with a daily session cap and rollover
-- Manifest V3 browser companion for Chrome and Firefox
-- 10 interactive roadmaps with in-browser Python (Pyodide) and SQL (PGlite) runtimes
-- Classrooms with a teacher dashboard and class-wide "Gap Map" weakness analysis
-- Google OAuth via Supabase, ES256 JWT validation, encrypted daily DB backups via GitHub Actions
+`React 19` `FastAPI` `Supabase` `Gemini` `Groq` `MV3 Extension`
 
-`React 19` `FastAPI` `Supabase` `Gemini` `Groq` `TypeScript` · 🔗 [Live app](https://retainhq.app) · [Firefox add-on](https://addons.mozilla.org/firefox/addon/retainhq-companion/) · *source private*
+🔗 [**Live app**](https://retainhq.app) · [Firefox add-on](https://addons.mozilla.org/firefox/addon/retainhq-companion/) · *source private*
 
----
+</td>
+<td width="50%" valign="top">
 
 ### 👁️ [Netra](https://github.com/Alok943/Netra)
-> Real-time obstacle detection and voice assistant for blind users
+**Real-time vision + voice for blind users.**
 
-A PWA that runs on an Android phone worn at chest height. It detects obstacles on-device, warns by vibration, names what's ahead by voice and answers spoken questions. Safety never depends on the internet: detection runs locally, and cloud AI (Gemini Live) is optional help on top.
+A phone PWA that detects obstacles on-device, warns by vibration, names what's ahead by voice and answers questions. Safety never depends on the internet.
 
-- YOLO on ONNX Runtime Web, WebGPU with WASM fallback, auto-selects model size by measured frame time
-- Distance and path estimation from bounding boxes, haptic + spoken alerts
-- Built for visually impaired users in India
+`YOLO` `ONNX Runtime Web` `WebGPU` `React` `Gemini Live`
 
-`React` `ONNX Runtime Web` `YOLO` `WebGPU` `Gemini Live` `PWA`
+🔗 [**Repo**](https://github.com/Alok943/Netra)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🏥 [MedSignal](https://github.com/Alok943/MedSignal)
-> Multi-agent clinical risk detection — AMD Developer Hackathon 2026
+**Multi-agent clinical risk detection.**
 
-Detects critical clinical risks in unstructured patient notes using parallel AI agents, deterministic safety rules and live FDA data for grounding.
+Parallel AI agents + deterministic safety rules + live FDA grounding flag critical risks in unstructured patient notes. *AMD Developer Hackathon 2026.*
 
 `CrewAI` `Llama 3` `AMD Developer Cloud` `Docker`
 
----
+🔗 [**Repo**](https://github.com/Alok943/MedSignal)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🏗️ [ArchiteX](https://github.com/Alok943/ArchiteX)
-> A multi-stage compiler pipeline that turns natural language into production-ready app configs
+**Natural language → production app configs.**
 
-Prompt → intent → data schema → validated app spec, with deterministic repair and multi-provider LLM routing.
+A multi-stage compiler pipeline: prompt → intent → schema → validated spec, with deterministic repair and multi-provider LLM routing.
 
-`React` `FastAPI` `Gemini` `Docker` · 🔗 [Live demo](https://architex-app.vercel.app)
+`React` `FastAPI` `Gemini` `Docker`
 
----
+🔗 [**Live demo**](https://architex-app.vercel.app) · [Repo](https://github.com/Alok943/ArchiteX)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🐉 [DragonEye-Auditor](https://github.com/Alok943/DragonEye-Auditor)
-> Hinglish toxicity classifier built as an RL environment — Meta × Scaler OpenEnv Hackathon
+**Hinglish toxicity moderation as an RL environment.**
 
-Trains and evaluates agents on content moderation for Indian e-commerce reviews in English, Hindi and Hinglish, including sarcasm. Three graded tasks, a deterministic reward bounded in [0, 1], and full OpenEnv spec compliance (passed Phase 1 & 2 validation).
+Three graded tasks with a deterministic [0, 1] reward, covering English, Hindi, Hinglish and sarcasm. Passed OpenEnv Phase 1 & 2. *Meta × Scaler OpenEnv Hackathon.*
 
-`FastAPI` `Gemini` `OpenEnv` `Docker` `Pydantic` · 🔗 [Live demo](https://huggingface.co/spaces/Alok8732/DragonEye-Auditor)
+`OpenEnv` `FastAPI` `Gemini` `Docker`
 
----
+🔗 [**Live demo**](https://huggingface.co/spaces/Alok8732/DragonEye-Auditor) · [Repo](https://github.com/Alok943/DragonEye-Auditor)
 
-### More
+</td>
+<td width="50%" valign="top">
+
+### 👗 [DressIt](https://github.com/Alok943/DressIt)
+**Find clothes you'll actually wear.**
+
+A 30-second visual style quiz narrows 11k+ Indian D2C products down to your edit, with a live counter and a ranked result set.
+
+`React` `FastAPI` `Vercel`
+
+🔗 [**Repo**](https://github.com/Alok943/DressIt)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🛰️ More projects</b></summary>
+<br />
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [DressIt](https://github.com/Alok943/DressIt) | 30-second visual style quiz that narrows 11k+ Indian D2C products to your edit | React, FastAPI |
-| [AppSpeX](https://github.com/Alok943/AppSpeX) | Plain English → validated, machine-readable AppSpec with an observability layer · [live](http://appspex.up.railway.app) | Next.js, multi-LLM |
-| [Cinematch](https://github.com/Alok943/Cinematch) | Hybrid movie recommender: typo-tolerant title search + embedding-based discovery | ChromaDB, Sentence Transformers, Streamlit |
-| [pdf4all](https://github.com/Alok943/pdf4all) | Local PDF toolkit: visual editor, page sorter, merge, split, extract | Flask, PyMuPDF, PDF.js |
+| [AppSpeX](https://github.com/Alok943/AppSpeX) | Plain English → validated, machine-readable AppSpec · [live](http://appspex.up.railway.app) | Next.js, multi-LLM |
+| [Cinematch](https://github.com/Alok943/Cinematch) | Hybrid movie recommender: typo-tolerant search + embedding discovery | ChromaDB, Sentence Transformers |
+| [pdf4all](https://github.com/Alok943/pdf4all) | Local PDF toolkit: visual editor, page sorter, merge, split | Flask, PyMuPDF, PDF.js |
 
----
+</details>
 
-## Skills
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:00d4ff&height=2" width="100%" />
 
-**Languages**
+## 🛠️ Tech Arsenal
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+<p align="center">
+  <b>Languages</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,postgres&theme=dark" />
+</p>
+<p align="center">
+  <b>AI / ML</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=sklearn,opencv&theme=dark" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" height="40" />
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" height="40" />
+  <img src="https://img.shields.io/badge/CrewAI-4B32C3?style=for-the-badge" height="40" />
+  <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" height="40" />
+</p>
+<p align="center">
+  <b>Backend · Frontend · Infra</b><br /><br />
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,nextjs,tailwind,supabase,docker,vercel,githubactions,git&theme=dark" />
+</p>
 
-**AI / ML**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f0c29,100:00d4ff&height=2" width="100%" />
 
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat&logo=onnx&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-AA4A44?style=flat)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21F?style=flat&logo=huggingface&logoColor=black)
-![CrewAI](https://img.shields.io/badge/CrewAI-4B32C3?style=flat)
+## 📡 Activity
 
-**LLMs & APIs**
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alok943&bg_color=0d1117&color=00d4ff&line=302b63&point=39ff14&area=true&area_color=302b63&hide_border=true&radius=8" width="100%" alt="Contribution graph" />
+</p>
 
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat&logo=google&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat&logo=huggingface&logoColor=black)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Alok943&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=39ff14&currStreakLabel=00d4ff" height="170" alt="GitHub streak" />
+</p>
 
-**Backend, Frontend & Infra**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=flat)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-
----
-
-📫 aloksingh98541@gmail.com · [LinkedIn](https://www.linkedin.com/in/alok-singh-61102222a) · [HuggingFace](https://huggingface.co/Alok8732)
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+</p>
