@@ -10,6 +10,21 @@ I build applied AI systems that run in the real world: multi-agent LLM pipelines
 
 ## Featured projects
 
+### 🧠 [RetainHQ](https://retainhq.app)
+> Track what you remember, not what you complete
+
+A learning-retention platform for engineers. Log what you study once (or let the browser extension capture it from LeetCode, YouTube, Coursera and more), and RetainHQ schedules reviews with the FSRS-4.5 spaced-repetition algorithm while an LLM examiner generates questions and grades your free recall.
+
+- FSRS-4.5 scheduler targeting 90% retention, with a daily session cap and rollover
+- Manifest V3 browser companion for Chrome and Firefox
+- 10 interactive roadmaps with in-browser Python (Pyodide) and SQL (PGlite) runtimes
+- Classrooms with a teacher dashboard and class-wide "Gap Map" weakness analysis
+- Google OAuth via Supabase, ES256 JWT validation, encrypted daily DB backups via GitHub Actions
+
+`React 19` `FastAPI` `Supabase` `Gemini` `Groq` `TypeScript` · 🔗 [Live app](https://retainhq.app) · [Firefox add-on](https://addons.mozilla.org/firefox/addon/retainhq-companion/) · *source private*
+
+---
+
 ### 👁️ [Netra](https://github.com/Alok943/Netra)
 > Real-time obstacle detection and voice assistant for blind users
 
