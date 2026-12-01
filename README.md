@@ -137,7 +137,7 @@ A 30-second visual style quiz narrows 11k+ Indian D2C products down to your edit
 </p>
 <p align="center">
   <b>AI / ML</b><br /><br />
-  <img src="https://skillicons.dev/icons?i=sklearn,opencv&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" />
   &nbsp;
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" height="40" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black" height="40" />
