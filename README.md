@@ -1,42 +1,63 @@
 # Hi, I'm Alok Singh 👋
 
-B.Tech AI & ML · Amity University Gurugram · 3rd Year
+**B.Tech AI & ML · Amity University Gurugram · Final Year**
 
-I build applied AI systems — focused on LLMs, NLP, and real-world ML pipelines. Currently exploring RL environments, RAG systems, and production-grade AI backends.
+I build applied AI systems that run in the real world: multi-agent LLM pipelines, on-device computer vision, retrieval and recommendation, and the production backends behind them.
 
-Open to internship opportunities in AI/ML.
+🔍 **Open to AI/ML internships and full-time roles.**
 
 ---
 
-## Projects
+## Featured projects
+
+### 👁️ [Netra](https://github.com/Alok943/Netra)
+> Real-time obstacle detection and voice assistant for blind users
+
+A PWA that runs on an Android phone worn at chest height. It detects obstacles on-device, warns by vibration, names what's ahead by voice and answers spoken questions. Safety never depends on the internet: detection runs locally, and cloud AI (Gemini Live) is optional help on top.
+
+- YOLO on ONNX Runtime Web, WebGPU with WASM fallback, auto-selects model size by measured frame time
+- Distance and path estimation from bounding boxes, haptic + spoken alerts
+- Built for visually impaired users in India
+
+`React` `ONNX Runtime Web` `YOLO` `WebGPU` `Gemini Live` `PWA`
+
+---
+
+### 🏥 [MedSignal](https://github.com/Alok943/MedSignal)
+> Multi-agent clinical risk detection — AMD Developer Hackathon 2026
+
+Detects critical clinical risks in unstructured patient notes using parallel AI agents, deterministic safety rules and live FDA data for grounding.
+
+`CrewAI` `Llama 3` `AMD Developer Cloud` `Docker`
+
+---
+
+### 🏗️ [ArchiteX](https://github.com/Alok943/ArchiteX)
+> A multi-stage compiler pipeline that turns natural language into production-ready app configs
+
+Prompt → intent → data schema → validated app spec, with deterministic repair and multi-provider LLM routing.
+
+`React` `FastAPI` `Gemini` `Docker` · 🔗 [Live demo](https://architex-app.vercel.app)
+
+---
 
 ### 🐉 [DragonEye-Auditor](https://github.com/Alok943/DragonEye-Auditor)
-> Hinglish toxicity classifier built as a reinforcement learning environment
+> Hinglish toxicity classifier built as an RL environment — Meta × Scaler OpenEnv Hackathon
 
-Built for the **Meta × Scaler OpenEnv Hackathon** — an RL environment that trains and evaluates AI agents on content moderation for Indian e-commerce reviews. Supports English, Hindi, and Hinglish with sarcasm/nuance detection.
+Trains and evaluates agents on content moderation for Indian e-commerce reviews in English, Hindi and Hinglish, including sarcasm. Three graded tasks, a deterministic reward bounded in [0, 1], and full OpenEnv spec compliance (passed Phase 1 & 2 validation).
 
-- 3 graded tasks with difficulty progression: language ID → moderation → sarcasm detection
-- Deterministic reward function bounded [0, 1] with task-conditioned episode sampling
-- Full OpenEnv spec compliance — passed Phase 1 & Phase 2 automated validation
-- Deployed live on HuggingFace Spaces with Dockerfile and OpenAI-compatible inference script
-
-`FastAPI` `Gemini 1.5 Flash` `OpenEnv` `Docker` `HuggingFace Spaces` `Pydantic`
-
-🔗 [Live Demo](https://huggingface.co/spaces/Alok8732/DragonEye-Auditor)
+`FastAPI` `Gemini` `OpenEnv` `Docker` `Pydantic` · 🔗 [Live demo](https://huggingface.co/spaces/Alok8732/DragonEye-Auditor)
 
 ---
 
-### 🎬 [Cinematch V2](https://github.com/Alok943/cinematch_v2)
-> Hybrid movie recommender that separates search from discovery
+### More
 
-Most recommenders conflate title search with semantic discovery — Cinematch solves this with a two-stage retrieval pipeline. Stage 1 handles exact and typo-tolerant title matching. Stage 2 delivers semantic recommendations via sentence embeddings with genre-aware filtering and hybrid ranking.
-
-- Two-stage retrieval: robust title matching + embedding-based semantic search
-- Noise filtering via similarity thresholds, genre overlap constraints, duplicate removal
-- Hybrid ranking combining semantic similarity, popularity, and recency
-- Trailer integration via TMDB API with YouTube fallback
-
-`ChromaDB` `Sentence Transformers` `Streamlit` `TMDB API` `Python`
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [DressIt](https://github.com/Alok943/DressIt) | 30-second visual style quiz that narrows 11k+ Indian D2C products to your edit | React, FastAPI |
+| [AppSpeX](https://github.com/Alok943/AppSpeX) | Plain English → validated, machine-readable AppSpec with an observability layer · [live](http://appspex.up.railway.app) | Next.js, multi-LLM |
+| [Cinematch](https://github.com/Alok943/Cinematch) | Hybrid movie recommender: typo-tolerant title search + embedding-based discovery | ChromaDB, Sentence Transformers, Streamlit |
+| [pdf4all](https://github.com/Alok943/pdf4all) | Local PDF toolkit: visual editor, page sorter, merge, split, extract | Flask, PyMuPDF, PDF.js |
 
 ---
 
@@ -45,13 +66,16 @@ Most recommenders conflate title search with semantic discovery — Cinematch so
 **Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 **AI / ML**
 
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat&logo=onnx&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-AA4A44?style=flat)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-FFD21F?style=flat&logo=huggingface&logoColor=black)
+![CrewAI](https://img.shields.io/badge/CrewAI-4B32C3?style=flat)
 
 **LLMs & APIs**
 
@@ -59,21 +83,15 @@ Most recommenders conflate title search with semantic discovery — Cinematch so
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21F?style=flat&logo=huggingface&logoColor=black)
 
-**Backend & Infra**
+**Backend, Frontend & Infra**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-000000?style=flat)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
 ---
 
-## Currently
-
-- Participating in **Meta × Scaler OpenEnv Hackathon**
-- Building toward production-grade LLM + RAG systems
-- Reading: *Atomic Habits*, *Deep Work*
-
----
-
-aloksingh98541@gmail.com · [LinkedIn](https://www.linkedin.com/in/alok-singh-61102222a) · [HuggingFace](https://huggingface.co/Alok8732)
+📫 aloksingh98541@gmail.com · [LinkedIn](https://www.linkedin.com/in/alok-singh-61102222a) · [HuggingFace](https://huggingface.co/Alok8732)
